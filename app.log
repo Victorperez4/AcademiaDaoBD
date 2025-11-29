@@ -1,0 +1,225 @@
+nov 28, 2025 8:59:47 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] pragma busy_timeout=3000
+nov 28, 2025 9:00:37 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] INSERT INTO Estudiantes (DNI, nombre, apellido, direccion, fecha_nacimiento, CP, telefono) VALUES(?,?,?,?,?,?,?)
+nov 28, 2025 9:00:37 P. M. com.ejemplodao.daos.EstudianteDao createRecord
+SEVERE: null
+nov 28, 2025 9:10:32 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] pragma busy_timeout=3000
+nov 28, 2025 9:10:49 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] SELECT id, DNI, nombre, apellido, direccion, fecha_nacimiento, CP, telefono FROM Estudiantes WHERE id = ?
+nov 28, 2025 9:10:49 P. M. com.ejemplodao.daos.EstudianteDao readRecord
+SEVERE: null
+org.sqlite.SQLiteException: [SQLITE_ERROR] SQL error or missing database (no such column: id)
+	at org.sqlite.core.DB.newSQLException(DB.java:1179)
+	at org.sqlite.core.DB.newSQLException(DB.java:1190)
+	at org.sqlite.core.DB.throwex(DB.java:1150)
+	at org.sqlite.core.NativeDB.prepare_utf8(Native Method)
+	at org.sqlite.core.NativeDB.prepare(NativeDB.java:135)
+	at org.sqlite.core.DB.prepare(DB.java:264)
+	at org.sqlite.core.CorePreparedStatement.<init>(CorePreparedStatement.java:46)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.<init>(JDBC3PreparedStatement.java:32)
+	at org.sqlite.jdbc4.JDBC4PreparedStatement.<init>(JDBC4PreparedStatement.java:25)
+	at org.sqlite.jdbc4.JDBC4Connection.prepareStatement(JDBC4Connection.java:34)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:225)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:205)
+	at com.ejemplodao.daos.EstudianteDao.readRecord(EstudianteDao.java:63)
+	at com.ejemplodao.daos.EstudianteDao.readRecord(EstudianteDao.java:1)
+	at com.ejemplodao.Main.main(Main.java:93)
+
+nov 28, 2025 9:11:02 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] SELECT id, DNI, nombre, apellido, direccion, fecha_nacimiento, CP, telefono FROM Estudiantes WHERE id = ?
+nov 28, 2025 9:11:02 P. M. com.ejemplodao.daos.EstudianteDao readRecord
+SEVERE: null
+org.sqlite.SQLiteException: [SQLITE_ERROR] SQL error or missing database (no such column: id)
+	at org.sqlite.core.DB.newSQLException(DB.java:1179)
+	at org.sqlite.core.DB.newSQLException(DB.java:1190)
+	at org.sqlite.core.DB.throwex(DB.java:1150)
+	at org.sqlite.core.NativeDB.prepare_utf8(Native Method)
+	at org.sqlite.core.NativeDB.prepare(NativeDB.java:135)
+	at org.sqlite.core.DB.prepare(DB.java:264)
+	at org.sqlite.core.CorePreparedStatement.<init>(CorePreparedStatement.java:46)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.<init>(JDBC3PreparedStatement.java:32)
+	at org.sqlite.jdbc4.JDBC4PreparedStatement.<init>(JDBC4PreparedStatement.java:25)
+	at org.sqlite.jdbc4.JDBC4Connection.prepareStatement(JDBC4Connection.java:34)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:225)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:205)
+	at com.ejemplodao.daos.EstudianteDao.readRecord(EstudianteDao.java:63)
+	at com.ejemplodao.daos.EstudianteDao.readRecord(EstudianteDao.java:1)
+	at com.ejemplodao.Main.main(Main.java:93)
+
+nov 28, 2025 9:11:26 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] INSERT INTO Estudiantes (DNI, nombre, apellido, direccion, fecha_nacimiento, CP, telefono) VALUES(?,?,?,?,?,?,?)
+nov 28, 2025 9:11:26 P. M. com.ejemplodao.daos.EstudianteDao createRecord
+SEVERE: null
+nov 28, 2025 9:11:29 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] SELECT id, DNI, nombre, apellido, direccion, fecha_nacimiento, CP, telefono FROM Estudiantes WHERE id = ?
+nov 28, 2025 9:11:29 P. M. com.ejemplodao.daos.EstudianteDao readRecord
+SEVERE: null
+org.sqlite.SQLiteException: [SQLITE_ERROR] SQL error or missing database (no such column: id)
+	at org.sqlite.core.DB.newSQLException(DB.java:1179)
+	at org.sqlite.core.DB.newSQLException(DB.java:1190)
+	at org.sqlite.core.DB.throwex(DB.java:1150)
+	at org.sqlite.core.NativeDB.prepare_utf8(Native Method)
+	at org.sqlite.core.NativeDB.prepare(NativeDB.java:135)
+	at org.sqlite.core.DB.prepare(DB.java:264)
+	at org.sqlite.core.CorePreparedStatement.<init>(CorePreparedStatement.java:46)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.<init>(JDBC3PreparedStatement.java:32)
+	at org.sqlite.jdbc4.JDBC4PreparedStatement.<init>(JDBC4PreparedStatement.java:25)
+	at org.sqlite.jdbc4.JDBC4Connection.prepareStatement(JDBC4Connection.java:34)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:225)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:205)
+	at com.ejemplodao.daos.EstudianteDao.readRecord(EstudianteDao.java:63)
+	at com.ejemplodao.daos.EstudianteDao.readRecord(EstudianteDao.java:1)
+	at com.ejemplodao.Main.main(Main.java:93)
+
+nov 28, 2025 9:24:22 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] pragma busy_timeout=3000
+nov 28, 2025 9:25:07 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] INSERT INTO Estudiantes (DNI, nombre, apellido, direccion, fecha_nacimiento, CP, telefono) VALUES(?,?,?,?,?,?,?)
+nov 28, 2025 9:25:07 P. M. com.ejemplodao.daos.EstudianteDao createRecord
+SEVERE: null
+nov 28, 2025 9:25:11 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] SELECT id, DNI, nombre, apellido, direccion, fecha_nacimiento, CP, telefono FROM Estudiantes WHERE id = ?
+nov 28, 2025 9:25:11 P. M. com.ejemplodao.daos.EstudianteDao readRecord
+SEVERE: null
+org.sqlite.SQLiteException: [SQLITE_ERROR] SQL error or missing database (no such column: id)
+	at org.sqlite.core.DB.newSQLException(DB.java:1179)
+	at org.sqlite.core.DB.newSQLException(DB.java:1190)
+	at org.sqlite.core.DB.throwex(DB.java:1150)
+	at org.sqlite.core.NativeDB.prepare_utf8(Native Method)
+	at org.sqlite.core.NativeDB.prepare(NativeDB.java:135)
+	at org.sqlite.core.DB.prepare(DB.java:264)
+	at org.sqlite.core.CorePreparedStatement.<init>(CorePreparedStatement.java:46)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.<init>(JDBC3PreparedStatement.java:32)
+	at org.sqlite.jdbc4.JDBC4PreparedStatement.<init>(JDBC4PreparedStatement.java:25)
+	at org.sqlite.jdbc4.JDBC4Connection.prepareStatement(JDBC4Connection.java:34)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:225)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:205)
+	at com.ejemplodao.daos.EstudianteDao.readRecord(EstudianteDao.java:63)
+	at com.ejemplodao.daos.EstudianteDao.readRecord(EstudianteDao.java:1)
+	at com.ejemplodao.Main.main(Main.java:93)
+
+nov 28, 2025 9:31:50 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] pragma busy_timeout=3000
+nov 28, 2025 9:32:11 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] pragma busy_timeout=3000
+nov 28, 2025 9:33:00 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] pragma busy_timeout=3000
+nov 28, 2025 9:34:09 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] pragma busy_timeout=3000
+nov 28, 2025 9:40:31 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] pragma busy_timeout=3000
+nov 28, 2025 9:41:19 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] pragma busy_timeout=3000
+nov 28, 2025 9:41:58 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] INSERT INTO Estudiantes (DNI, nombre, apellido, direccion, fecha_nacimiento, CP, telefono) VALUES(?,?,?,?,?,?,?)
+nov 28, 2025 9:41:58 P. M. com.ejemplodao.daos.EstudianteDao createRecord
+SEVERE: null
+nov 28, 2025 9:42:03 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] SELECT DNI, nombre, apellido, direccion, fecha_nacimiento, CP, telefono FROM Estudiantes WHERE DNI = ?
+nov 28, 2025 9:42:03 P. M. com.ejemplodao.daos.EstudianteDao readRecord
+SEVERE: null
+org.sqlite.SQLiteException: [SQLITE_ERROR] SQL error or missing database (no such column: telefono)
+	at org.sqlite.core.DB.newSQLException(DB.java:1179)
+	at org.sqlite.core.DB.newSQLException(DB.java:1190)
+	at org.sqlite.core.DB.throwex(DB.java:1150)
+	at org.sqlite.core.NativeDB.prepare_utf8(Native Method)
+	at org.sqlite.core.NativeDB.prepare(NativeDB.java:135)
+	at org.sqlite.core.DB.prepare(DB.java:264)
+	at org.sqlite.core.CorePreparedStatement.<init>(CorePreparedStatement.java:46)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.<init>(JDBC3PreparedStatement.java:32)
+	at org.sqlite.jdbc4.JDBC4PreparedStatement.<init>(JDBC4PreparedStatement.java:25)
+	at org.sqlite.jdbc4.JDBC4Connection.prepareStatement(JDBC4Connection.java:34)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:225)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:205)
+	at com.ejemplodao.daos.EstudianteDao.readRecord(EstudianteDao.java:63)
+	at com.ejemplodao.daos.EstudianteDao.readRecord(EstudianteDao.java:1)
+	at com.ejemplodao.Main.main(Main.java:93)
+
+nov 28, 2025 9:43:24 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] DELETE FROM Estudiantes WHERE DNI = ?
+nov 28, 2025 9:43:24 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] begin;
+nov 28, 2025 9:43:24 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] commit;
+nov 28, 2025 9:43:40 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] SELECT DNI, nombre, apellido, direccion, fecha_nacimiento, CP, telefono FROM Estudiantes
+nov 28, 2025 9:43:40 P. M. com.ejemplodao.daos.EstudianteDao readRecords
+SEVERE: null
+org.sqlite.SQLiteException: [SQLITE_ERROR] SQL error or missing database (no such column: telefono)
+	at org.sqlite.core.DB.newSQLException(DB.java:1179)
+	at org.sqlite.core.DB.newSQLException(DB.java:1190)
+	at org.sqlite.core.DB.throwex(DB.java:1150)
+	at org.sqlite.core.NativeDB.prepare_utf8(Native Method)
+	at org.sqlite.core.NativeDB.prepare(NativeDB.java:135)
+	at org.sqlite.core.DB.prepare(DB.java:264)
+	at org.sqlite.core.CorePreparedStatement.<init>(CorePreparedStatement.java:46)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.<init>(JDBC3PreparedStatement.java:32)
+	at org.sqlite.jdbc4.JDBC4PreparedStatement.<init>(JDBC4PreparedStatement.java:25)
+	at org.sqlite.jdbc4.JDBC4Connection.prepareStatement(JDBC4Connection.java:34)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:225)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:205)
+	at com.ejemplodao.daos.EstudianteDao.readRecords(EstudianteDao.java:127)
+	at com.ejemplodao.Main.main(Main.java:99)
+
+nov 28, 2025 9:50:27 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] pragma busy_timeout=3000
+nov 28, 2025 9:51:03 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] INSERT INTO Estudiantes (DNI, nombre, apellido, direccion, fecha_nacimiento, CP, telefono) VALUES(?,?,?,?,?,?,?)
+nov 28, 2025 9:51:03 P. M. com.ejemplodao.daos.EstudianteDao createRecord
+SEVERE: null
+nov 28, 2025 10:05:24 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] pragma busy_timeout=3000
+nov 28, 2025 10:06:03 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] INSERT INTO Estudiantes (DNI, nombre, apellido, direccion, fecha_nacimiento, CP, telefono) VALUES(?,?,?,?,?,?,?)
+nov 28, 2025 10:06:03 P. M. com.ejemplodao.daos.EstudianteDao createRecord
+SEVERE: null
+nov 28, 2025 10:06:11 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] SELECT DNI, nombre, apellido, direccion, fecha_nacimiento, CP, telefono FROM Estudiantes WHERE DNI = ?
+nov 28, 2025 10:06:11 P. M. com.ejemplodao.daos.EstudianteDao readRecord
+SEVERE: null
+org.sqlite.SQLiteException: [SQLITE_ERROR] SQL error or missing database (no such column: telefono)
+	at org.sqlite.core.DB.newSQLException(DB.java:1179)
+	at org.sqlite.core.DB.newSQLException(DB.java:1190)
+	at org.sqlite.core.DB.throwex(DB.java:1150)
+	at org.sqlite.core.NativeDB.prepare_utf8(Native Method)
+	at org.sqlite.core.NativeDB.prepare(NativeDB.java:135)
+	at org.sqlite.core.DB.prepare(DB.java:264)
+	at org.sqlite.core.CorePreparedStatement.<init>(CorePreparedStatement.java:46)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.<init>(JDBC3PreparedStatement.java:32)
+	at org.sqlite.jdbc4.JDBC4PreparedStatement.<init>(JDBC4PreparedStatement.java:25)
+	at org.sqlite.jdbc4.JDBC4Connection.prepareStatement(JDBC4Connection.java:34)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:225)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:205)
+	at com.ejemplodao.daos.EstudianteDao.readRecord(EstudianteDao.java:64)
+	at com.ejemplodao.daos.EstudianteDao.readRecord(EstudianteDao.java:1)
+	at com.ejemplodao.Main.main(Main.java:93)
+
+nov 28, 2025 10:10:51 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] pragma busy_timeout=3000
+nov 28, 2025 10:11:15 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] INSERT INTO Estudiantes (DNI, nombre, apellido, direccion, fecha_nacimiento, CP, telefono) VALUES(?,?,?,?,?,?,?)
+nov 28, 2025 10:11:15 P. M. com.ejemplodao.daos.EstudianteDao createRecord
+SEVERE: null
+nov 28, 2025 10:11:21 P. M. org.sqlite.util.LoggerFactory$JDKLogger trace
+FINEST: DriverManager [main] [SQLite EXEC] SELECT DNI, nombre, apellido, direccion, fecha_nacimiento, CP, telefono FROM Estudiantes WHERE DNI = ?
+nov 28, 2025 10:11:21 P. M. com.ejemplodao.daos.EstudianteDao readRecord
+SEVERE: null
+org.sqlite.SQLiteException: [SQLITE_ERROR] SQL error or missing database (no such column: telefono)
+	at org.sqlite.core.DB.newSQLException(DB.java:1179)
+	at org.sqlite.core.DB.newSQLException(DB.java:1190)
+	at org.sqlite.core.DB.throwex(DB.java:1150)
+	at org.sqlite.core.NativeDB.prepare_utf8(Native Method)
+	at org.sqlite.core.NativeDB.prepare(NativeDB.java:135)
+	at org.sqlite.core.DB.prepare(DB.java:264)
+	at org.sqlite.core.CorePreparedStatement.<init>(CorePreparedStatement.java:46)
+	at org.sqlite.jdbc3.JDBC3PreparedStatement.<init>(JDBC3PreparedStatement.java:32)
+	at org.sqlite.jdbc4.JDBC4PreparedStatement.<init>(JDBC4PreparedStatement.java:25)
+	at org.sqlite.jdbc4.JDBC4Connection.prepareStatement(JDBC4Connection.java:34)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:225)
+	at org.sqlite.jdbc3.JDBC3Connection.prepareStatement(JDBC3Connection.java:205)
+	at com.ejemplodao.daos.EstudianteDao.readRecord(EstudianteDao.java:64)
+	at com.ejemplodao.daos.EstudianteDao.readRecord(EstudianteDao.java:1)
+	at com.ejemplodao.Main.main(Main.java:91)
+
